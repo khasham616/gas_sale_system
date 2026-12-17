@@ -1,0 +1,13 @@
+# Secrete & local environment
+.env
+.env.*
+
+# Python / Django
+__pycache__/
+*/py[cod]
+venv/
+.venv/
+
+# Node/ vue / React
+node_module/
+dist/
